@@ -1,0 +1,8 @@
+tipo,origem,usuario,detalhes
+TENTATIVA_LOGIN_FALHA,203.0.113.45,admin,"15 tentativas em 2 minutos"
+ACESSO_ORIGEM_ESTRANHA,198.51.100.7,maria,"acesso de país fora do padrão"
+TRANSFERENCIA_ARQUIVO,192.168.0.20,joao,"2 GB enviados para host desconhecido"
+SOFTWARE_NAO_AUTORIZADO,10.0.0.15,pedro,"instalação de programa não homologado"
+ALTERACAO_PERMISSOES,10.0.0.8,root,"permissões alteradas para admin"
+VARREDURA_REDE,203.0.113.99,,"varredura de portas detectada"
+OUTRO,192.168.0.30,ana,"acesso normal ao sistema"
